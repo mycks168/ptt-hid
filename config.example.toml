@@ -1,0 +1,9 @@
+# config.local.toml にコピーして、端末の配線と USB コントローラを設定する。
+[gpio]
+chip = "/dev/gpiochip0"
+line = 17
+
+[hid]
+device = "/dev/hidg0"
+# 空なら既存 UDC が 1 台の場合だけ自動選択する。
+udc = ""
